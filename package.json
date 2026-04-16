@@ -1,0 +1,54 @@
+{
+  "name": "problem-solver",
+  "version": "1.0.0",
+  "description": "An advanced AGI to solve mathematical problems using advanced reasoning, thinking, communication and medium-based transmission.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "problem-solver": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "math",
+    "solver",
+    "ollama",
+    "ai",
+    "reasoning",
+    "agi",
+    "problem-solver"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "ai": "^4.3.0",
+    "@ai-sdk/openai-compatible": "^0.2.0",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "enquirer": "^2.4.1",
+    "ora": "^8.2.0",
+    "boxen": "^8.0.1",
+    "figures": "^6.1.0",
+    "conf": "^13.1.0",
+    "gradient-string": "^3.0.0",
+    "cli-table3": "^0.6.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "@types/node": "^22.15.0",
+    "@types/gradient-string": "^1.1.6",
+    "tsx": "^4.19.0"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "author": "example",
+    "created_at": "2026-04-16T00:00:00Z",
+    "tags": ["algebra", "calculus", "geometry"]
+  },
+  "problems": [
+    {
+      "id": "p119-001",
+      "title": "Quadratic Roots",
+      "description": "Find the roots of the equation 3x² - 7x + 2 = 0. Express the roots as exact fractions.",
+      "category": "algebra",
+      "difficulty": "elementary",
+      "constraints": ["Express as exact values, not decimals"],
+      "variables": { "a": "3", "b": "-7", "c": "2" },
+      "expected_format": "Two roots as fractions"
+    },
+    {
+      "id": "p119-002",
+      "title": "Definite Integral",
+      "description": "Evaluate the definite integral of (2x³ - 3x + 1) dx from x = 0 to x = 2.",
+      "category": "calculus",
+      "difficulty": "intermediate",
+      "expected_format": "Single numeric value"
+    },
+    {
+      "id": "p119-003",
+      "title": "Triangle Area via Heron's Formula",
+      "description": "A triangle has sides of length 13, 14, and 15. Find its exact area using Heron's formula.",
+      "category": "geometry",
+      "difficulty": "intermediate",
+      "variables": { "a": "13", "b": "14", "c": "15" },
+      "expected_format": "Exact numeric area"
+    },
+    {
+      "id": "p119-004",
+      "title": "Eigenvalues of 2x2 Matrix",
+      "description": "Find the eigenvalues of the matrix [[4, 1], [2, 3]].",
+      "category": "linear_algebra",
+      "difficulty": "intermediate",
+      "expected_format": "Two eigenvalues"
+    },
+    {
+      "id": "p119-005",
+      "title": "Probability with Bayes' Theorem",
+      "description": "A test for a disease is 95% accurate (true positive rate) and has a 3% false positive rate. If 1% of the population has the disease, what is the probability a person who tests positive actually has the disease?",
+      "category": "probability",
+      "difficulty": "intermediate",
+      "hints": ["Use Bayes' theorem", "Consider base rate"],
+      "expected_format": "Probability as a percentage rounded to 2 decimal places"
+    }
+  ]
+}
